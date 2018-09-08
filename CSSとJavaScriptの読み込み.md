@@ -12,8 +12,14 @@ $ tree
     └── index.html
 ```
 
+
 ### 実行
 
 ```bash
 $ python3 ./server.py
 ```
+
+
+### 確認
+
+http://127.0.0.1:8080
