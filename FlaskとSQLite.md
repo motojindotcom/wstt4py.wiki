@@ -1,3 +1,14 @@
+### SQLite
+
+```bash
+$ sqlite3 flask.sqlite
+sqlite> create table user(id integer, name text, old integer, address text);
+sqlite> insert into user values(1, 'Yamada', 19, 'Tokyo');
+sqlite> insert into user values(2, 'Honda', 20, 'Nagoya');
+sqlite> insert into user values(3, 'Lee', 23, 'Osaka');
+sqlite> .exit
+```
+
 ### インストールとディレクトリ構成 
 
 ```bash
