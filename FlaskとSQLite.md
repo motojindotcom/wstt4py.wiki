@@ -1,6 +1,6 @@
 ### SQLite
 
-```bash
+```sql
 $ sqlite3 flask.sqlite
 sqlite> create table user(id integer, name text, old integer, address text);
 sqlite> insert into user values(1, 'Yamada', 19, 'Tokyo');
